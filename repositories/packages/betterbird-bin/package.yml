@@ -1,0 +1,7 @@
+label: "Betterbird"
+description: "Betterbird is a fine-tuned version of Mozilla Thunderbird, Thunderbird on steroids, if you will."
+url: "https://www.betterbird.eu/"
+source:
+  url: "https://github.com/Betterbird/thunderbird-patches/"
+repository:
+  url: "https://aur.archlinux.org/packages/betterbird-bin"

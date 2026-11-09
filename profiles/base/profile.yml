@@ -11,9 +11,9 @@ packages:
   bash:
     priority: "high"
   bash-completion:
-  bash-language-server:
   bat:
     themes: true
+  betterbird-bin:
   bind:
   blesh-git:
   brave-bin:
@@ -24,11 +24,6 @@ packages:
   btrfs-progs:
   btrfsmaintenance:
   cups:
-  direnv:
-    priority: "high"
-  docker:
-  docker-buildx:
-  docker-compose:
   dolphin:
   downgrade:
   expac:
@@ -37,20 +32,16 @@ packages:
   fastfetch:
   fd:
   ffmpegthumbs:
-  filezilla:
   firefox:
   fwupd:
   fzf:
     themes: true
   git:
     priority: "highest"
-  gita:
-  github-cli:
-  go:
-    priority: "high"
   grub:
     themes: true
   gwenview:
+  imagemagick:
   iotop-c:
   kate:
   kcalc:
@@ -60,32 +51,25 @@ packages:
     themes: true
   konsole:
     themes: true
-  kpackage:
   kscreenlocker:
     themes: true
   kwin:
-  lazygit:
-    themes: true
   less:
   libreoffice-fresh:
     themes: true
   lsof:
   man-db:
   man-pages:
-  mise:
-    priority: "high"
+  mpv:
+  mpv-uosc:
+  nawk:
   ncdu:
-  neovim:
-    themes: true
   nmap:
-  nordvpn-bin:
-  nordvpn-gui-bin:
   ntfs-3g:
   ntfsprogs:
+  nvme-cli:
   nvtop:
   okular:
-  onedrive-abraunegg:
-  onedrivegui:
   openssh:
   pacman:
     priority: "high"
@@ -94,40 +78,32 @@ packages:
     themes: true
   papirus-icon-theme-git:
   partitionmanager:
+  perl-archive-zip:
   perl-image-exiftool:
   pigz:
+  plasma-login-manager:
+    themes: true
   plocate:
-  pnpm:
-  postman-bin:
   procs:
-  python-shtab:
   reflector:
     priority: "high"
   ripgrep:
   rsync:
-  sddm:
-    themes: true
-  shellcheck:
-  shfmt:
   sshfs:
   starship:
     themes: true
   superfile:
     themes: true
   systemd:
-  thunderbird:
   tldr:
   tmux:
     themes: true
-  tmuxp:
   ufw:
   unrar:
   unzip:
   usbutils:
-  uv:
   vim:
     themes: true
-  visual-studio-code-bin:
   wl-clipboard:
   yay:
     priority: "highest"

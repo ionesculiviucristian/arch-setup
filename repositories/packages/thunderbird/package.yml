@@ -1,7 +1,0 @@
-label: "Thunderbird"
-description: "Standalone mail and news reader from mozilla.org"
-url: "https://www.thunderbird.net/"
-source:
-  url: "https://github.com/thunderbird/thunderbird-desktop/"
-repository:
-  url: "https://archlinux.org/packages/extra/x86_64/thunderbird/"
